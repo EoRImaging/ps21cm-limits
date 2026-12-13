@@ -55,7 +55,8 @@ experimental sensitivity forecasts. The data are stored in easy-to-use,
 human-readable YAML files that provide a common schema for contributions from
 the community. For interfacing, the package provides a Python API, a
 command-line interface (CLI), and an easy-to-use browser-based graphical
-interface (GUI) to access, filter and plot the packaged data.
+interface (GUI) to access, filter and plot the packaged data. The GUI is
+currently available at [ps21cmlimits.streamlit.app](https://ps21cmlimits.streamlit.app).
 
 # Statement of need
 
@@ -110,8 +111,8 @@ The package currently bundles upper limits from 25+ publications across eight
 telescopes (listed in the Statement of need), alongside several theoretical
 model predictions [@Mesinger2016; @Munoz2018; @Munoz2022; @PaganoLiu2020] and
 SKA-Low sensitivity forecasts [@Breitman2026]. Each YAML file includes the
-telescope name  (or simulator in case of theoretical model prediction), first
-author of the paper, publication year, DOI, and the power spectrum data itself:
+telescope name (or simulator in the case of theoretical models), first author
+of the paper, publication year, DOI, and the power spectrum data itself:
 
 ```yaml
 telescope: GMRT
@@ -127,7 +128,7 @@ data:
 Users can also pass the path to their own YAML file wherever a dataset name is
 accepted, for example to compare unpublished results against the literature.
 
-__API:__ The Python library exposes a straightforward programmatic interface
+__API__: The Python library exposes a straightforward programmatic interface
 (API). The limits are loaded as `DataSet` objects, which store the metadata
 (telescope, author, year, DOI) and a `Data` object. The power spectrum values in
 the `Data` object are stored as a ragged two-dimensional array in which each
@@ -138,9 +139,9 @@ so the same code paths handle all three seamlessly. Once loaded, the `DataSet`
 objects can be filtered by redshift, wavenumber or $\Delta^2$, or reduced to the
 lowest limit in each redshift bin, through method chaining
 (e.g. `load_limit_data("HERA2026").select_z_range(7, 10).select_k_range(0.1, 1)`).
-The object can even be exported as a `pandas` DataFrame to be viewed and handled
-as a table. Two plotting functions, `plot_vs_k` and `plot_vs_z`, show the limits
-as a function of wavenumber and of redshift respectively.
+Each object can even be exported as a `pandas` DataFrame to be viewed and
+handled as a table. Two plotting functions, `plot_vs_k` and `plot_vs_z`, show
+the limits as a function of wavenumber and of redshift respectively.
 
 __CLI__: In addition to the programmatic interface, the Python library also
 provides a command-line interface (CLI), built using
@@ -189,7 +190,7 @@ that walks through common use cases.
 
 Although `ps21cm-limits` itself is new, its predecessor `eor_limits` has served
 as a community-maintained resource since 2019 when it was first written by
-authors Nichole Barry and Bryna Hazelton. Since its conception, several
+authors Nichole Barry and Bryna Hazelton. Since its inception, several
 researchers have contributed new limits and theory models, adding their own
 published results. In some cases, the authors have provided data for $k$-bins
 that were not quoted in the original publications. The package has been used to
