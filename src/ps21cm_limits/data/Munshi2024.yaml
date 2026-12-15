@@ -2,12 +2,13 @@ telescope: NenuFAR
 author: Munshi
 year: 2024
 doi: 10.1051/0004-6361/202348329
-
+notes:
+    - The k values are calculated using geometric means in each log-bin, as mentioned in the paper.
 data:
-    delta_squared: [[2.4e7]]
-    k: [[0.041]]
-    k_lower:
-    k_upper:
+    delta_squared: [[23.60e6, 93.52e6, 323.54e6, 555.41e6, 846.12e6, 1327.49e6]]
+    k: [[0.044, 0.068, 0.106, 0.165, 0.257, 0.401]]
+    k_lower: [[0.036, 0.055, 0.086, 0.134, 0.207, 0.322]]
+    k_upper: [[0.055, 0.086, 0.134, 0.207, 0.322, 0.5]]
     z: [20.3]
     z_lower:
     z_upper:
