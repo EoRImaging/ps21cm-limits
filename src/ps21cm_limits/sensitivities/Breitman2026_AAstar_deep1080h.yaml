@@ -1,7 +1,7 @@
 telescope: SKA-Low AA*
 author: Breitman
 year: 2026
-doi: 10.48550/arXiv.2606.00219
+doi: 10.1051/0004-6361/202661186
 k_unit: h/Mpc
 notes:
     - Forecast 1-sigma sensitivity of the SKA-Low AA* layout (307 stations), computed with 21cmSense for the SKA forecasts of Breitman et al. 2026 (arXiv:2606.00219, accepted by A&A).
